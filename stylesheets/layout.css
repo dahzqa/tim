@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  height: 100%;
+}
+body {
+  width: 100%;
+  background-color: #eee;
+  font-family: 'PT Root UI';
+  font-size: 1.6vw;
+  margin: 0;
+  padding: 0;
+}
+.pervEcr{
+  width: 100%;
+  background-image: url(../images/Frame\ 3.png);
+  aspect-ratio: 163 / 988;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.kar{
+  width: 70%;
+  left: 17%;
+  top: 2%;
+  background-image: url(../images/kar.png);
+  aspect-ratio: 1098 / 647;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+
